@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">红果自动上划</string>
+    <string name="accessibility_description">在红果短剧中读取文字，Android 11 及以上可截图匹配竖屏底部或横屏右上角提示。截图仅在本机处理，不保存。确认后上划，提示仍在时最多补划一次。</string>
+</resources>
